@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M 50,10 A 40,40 0 0,1 50,90 A 40,40 0 0,1 50,10 Z M 50,20 A 30,30 0 0,0 50,80 A 30,30 0 0,0 50,20 Z' fill='%230D47A1' fill-rule='evenodd' /%3E%3Cpath d='M 50,5 L 50,15 M 50,85 L 50,95 M 5,50 L 15,50 M 85,50 L 95,50 M 21,21 L 28,28 M 72,72 L 79,79 M 21,79 L 28,72 M 72,28 L 79,21' stroke='%230D47A1' stroke-width='10' stroke-linecap='round'/%3E%3Cpath d='M50 28 L56.12 40.24 L69.51 42.16 L59.75 51.4 L61.85 64.76 L50 58 L38.15 64.76 L40.25 51.4 L30.49 42.16 L43.88 40.24 Z' fill='%23FFC107'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASN Talent Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#0D47A1', // Deep Blue
+              'secondary': '#1565C0', // Medium Blue
+              'accent': '#FFC107', // Amber/Gold
+              'background': '#F4F7FC',
+              'surface': '#FFFFFF',
+              'text-primary': '#1A202C',
+              'text-secondary': '#4A5568',
+            },
+            boxShadow: {
+              'soft': '0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.07)',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.13.0",
+    "recharts": "https://esm.sh/recharts@^3.1.2",
+    "@heroicons/react/": "https://esm.sh/@heroicons/react@^2.2.0/",
+    "jspdf": "https://esm.sh/jspdf@2.5.1",
+    "jspdf-autotable": "https://esm.sh/jspdf-autotable@3.8.2",
+    "xlsx": "https://esm.sh/xlsx@^0.18.5"
+  }
+}
+</script>
+</head>
+  <body class="bg-background">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

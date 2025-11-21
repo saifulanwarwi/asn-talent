@@ -1,0 +1,6 @@
+{
+  "name": "ASN Talent Management System",
+  "description": "A modern, comprehensive web application to manage state civil apparatus (ASN) talent in accordance with Indonesian government regulations. It features a 9-box talent grid, succession planning, detailed employee profiles, and AI-powered insights via the Gemini API to assist with regulatory questions and talent analysis.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
